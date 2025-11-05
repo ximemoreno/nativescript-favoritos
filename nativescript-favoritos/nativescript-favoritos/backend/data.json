@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "title": "Introducción a NativeScript",
+      "description": "Curso básico",
+      "category": "curso"
+    },
+    {
+      "id": "2",
+      "title": "Guía Express",
+      "description": "Desarrollo backend",
+      "category": "tutorial"
+    },
+    {
+      "id": "3",
+      "title": "Angular avanzado",
+      "description": "NgRx y Redux",
+      "category": "curso"
+    },
+    {
+      "id": "4",
+      "title": "Buscar y guardar favoritos",
+      "description": "Ejemplo práctico",
+      "category": "demo"
+    }
+  ]
+}

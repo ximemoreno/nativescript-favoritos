@@ -1,0 +1,16 @@
+{
+  "name": "mobile-app",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "ns run android",
+    "build": "ns build android"
+  },
+  "dependencies": {
+    "@angular/common": "^13.0.0",
+    "@angular/core": "^13.0.0",
+    "@ngrx/store": "^13.0.0",
+    "@nativescript/angular": "^13.0.0",
+    "@nativescript/core": "^8.0.0",
+    "rxjs": "^7.0.0"
+  }
+}
